@@ -68,3 +68,26 @@ func TestWritePCReportsIPv4AsNonIPv6(t *testing.T) {
 		})
 	}
 }
+
+// resetTimeout runs for every packet sent or received, so it should rearm the
+// existing timer rather than allocate a new one.
+func TestResetTimeoutReusesTimer(t *testing.T) {
+	var k keyStore
+	info := new(keyInfo)
+	k.resetTimeout(info)
+	defer info.timeout.Stop()
+	if allocs := testing.AllocsPerRun(100, func() { k.resetTimeout(info) }); allocs != 0 {
+		t.Fatalf("resetTimeout allocated %v times per call, want 0", allocs)
+	}
+}
+
+func BenchmarkResetTimeout(b *testing.B) {
+	var k keyStore
+	info := new(keyInfo)
+	k.resetTimeout(info)
+	defer info.timeout.Stop()
+	b.ReportAllocs()
+	for b.Loop() {
+		k.resetTimeout(info)
+	}
+}
