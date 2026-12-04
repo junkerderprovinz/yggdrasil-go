@@ -43,6 +43,7 @@ type Core struct {
 		nodeinfoPrivacy    NodeInfoPrivacy            // immutable after startup
 		_allowedPublicKeys map[[32]byte]struct{}      // configurable after startup
 		groupPassword      string                     // immutable after startup
+		peerQueueSize      uint64                     // immutable after startup
 	}
 	pathNotify func(ed25519.PublicKey)
 }
@@ -100,6 +101,7 @@ func New(cert *tls.Certificate, logger Logger, opts ...SetupOption) (*Core, erro
 		c.config.groupPassword,
 		iwn.WithBloomTransform(keyXform),
 		iwn.WithPeerMaxMessageSize(65535*2),
+		iwn.WithPeerQueueSize(c.config.peerQueueSize),
 		iwn.WithPathNotify(c.doPathNotify),
 	); err != nil {
 		return nil, fmt.Errorf("error creating encryption: %w", err)

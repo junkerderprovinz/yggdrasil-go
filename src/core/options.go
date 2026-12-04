@@ -37,6 +37,8 @@ func (c *Core) _applyOption(opt SetupOption) (err error) {
 		c.config._allowedPublicKeys[pk] = struct{}{}
 	case GroupPassword:
 		c.config.groupPassword = string(v)
+	case PeerQueueSize:
+		c.config.peerQueueSize = uint64(v)
 	}
 	return
 }
@@ -56,6 +58,10 @@ type AllowedPublicKey ed25519.PublicKey
 type PeerFilter func(net.IP) bool
 type GroupPassword string
 
+// PeerQueueSize is how many bytes may wait for a peer, or for ReadFrom, before
+// the oldest packets are dropped. Zero keeps the limit at the largest message.
+type PeerQueueSize uint64
+
 func (a ListenAddress) isSetupOption()    {}
 func (a Peer) isSetupOption()             {}
 func (a NodeInfo) isSetupOption()         {}
@@ -63,3 +69,4 @@ func (a NodeInfoPrivacy) isSetupOption()  {}
 func (a AllowedPublicKey) isSetupOption() {}
 func (a PeerFilter) isSetupOption()       {}
 func (a GroupPassword) isSetupOption()    {}
+func (a PeerQueueSize) isSetupOption()    {}
