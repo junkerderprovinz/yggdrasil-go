@@ -165,7 +165,8 @@ func (k *keyStore) update(key ed25519.PublicKey) *keyInfo {
 
 func (k *keyStore) resetTimeout(info *keyInfo) {
 	if info.timeout != nil {
-		info.timeout.Stop()
+		info.timeout.Reset(keyStoreTimeout)
+		return
 	}
 	info.timeout = time.AfterFunc(keyStoreTimeout, func() {
 		k.mutex.Lock()
