@@ -1,5 +1,9 @@
 # Yggdrasil
 
+> This is the fork [ParleyPort](https://github.com/junkerderprovinz/parleyport) builds on, under its own module path `github.com/junkerderprovinz/yggdrasil-go` so that apps using ParleyPort need no `replace`. It uses the ParleyPort fork of [ironwood](https://github.com/junkerderprovinz/ironwood) and differs from upstream only in changes that are offered upstream as well; once they are merged there, ParleyPort goes back to [yggdrasil-network/yggdrasil-go](https://github.com/yggdrasil-network/yggdrasil-go). The `develop` branch follows upstream, `parleyport` is what ParleyPort uses.
+>
+> - `PeerQueueSize` gives the peer and receive queues room of their own, so a 65535 byte MTU no longer drops packets as soon as two of them wait ([#1419](https://github.com/yggdrasil-network/yggdrasil-go/issues/1419)).
+
 [![Build status](https://github.com/yggdrasil-network/yggdrasil-go/actions/workflows/ci.yml/badge.svg)](https://github.com/yggdrasil-network/yggdrasil-go/actions/workflows/ci.yml)
 
 ## Introduction
