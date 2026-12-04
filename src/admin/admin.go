@@ -14,7 +14,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/yggdrasil-network/yggdrasil-go/src/core"
+	"github.com/junkerderprovinz/yggdrasil-go/src/core"
 )
 
 // TODO: Add authentication

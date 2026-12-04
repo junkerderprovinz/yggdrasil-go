@@ -8,9 +8,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/Arceliar/ironwood/network"
+	"github.com/junkerderprovinz/ironwood/network"
 
-	"github.com/yggdrasil-network/yggdrasil-go/src/address"
+	"github.com/junkerderprovinz/yggdrasil-go/src/address"
 )
 
 func (c *AdminSocket) _applyOption(opt SetupOption) {

@@ -1,15 +1,15 @@
-module github.com/yggdrasil-network/yggdrasil-go
+module github.com/junkerderprovinz/yggdrasil-go
 
 go 1.26.0
 
 require (
-	github.com/Arceliar/ironwood v0.0.0-20261023231900-0712eccbb962
 	github.com/Arceliar/phony v0.0.0-20220903101357-530938a4b13d
 	github.com/cheggaaa/pb/v3 v3.3.0
 	github.com/coder/websocket v1.8.15
 	github.com/gologme/log v1.3.0
 	github.com/hashicorp/go-syslog v1.0.1
 	github.com/hjson/hjson-go/v4 v4.7.1
+	github.com/junkerderprovinz/ironwood v0.0.0-20261204000050-1ccf75e01285
 	github.com/kardianos/minwinsvc v1.0.2
 	github.com/quic-go/quic-go v0.66.0
 	github.com/vishvananda/netlink v1.3.1

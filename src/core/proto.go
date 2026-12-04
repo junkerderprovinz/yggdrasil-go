@@ -9,10 +9,10 @@ import (
 	"net"
 	"time"
 
-	iwt "github.com/Arceliar/ironwood/types"
+	iwt "github.com/junkerderprovinz/ironwood/types"
 	"github.com/Arceliar/phony"
 
-	"github.com/yggdrasil-network/yggdrasil-go/src/address"
+	"github.com/junkerderprovinz/yggdrasil-go/src/address"
 )
 
 const (

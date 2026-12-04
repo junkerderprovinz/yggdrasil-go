@@ -18,11 +18,11 @@ import (
 	"github.com/olekukonko/tablewriter"
 	"github.com/olekukonko/tablewriter/renderer"
 	"github.com/olekukonko/tablewriter/tw"
-	"github.com/yggdrasil-network/yggdrasil-go/src/admin"
-	"github.com/yggdrasil-network/yggdrasil-go/src/core"
-	"github.com/yggdrasil-network/yggdrasil-go/src/multicast"
-	"github.com/yggdrasil-network/yggdrasil-go/src/tun"
-	"github.com/yggdrasil-network/yggdrasil-go/src/version"
+	"github.com/junkerderprovinz/yggdrasil-go/src/admin"
+	"github.com/junkerderprovinz/yggdrasil-go/src/core"
+	"github.com/junkerderprovinz/yggdrasil-go/src/multicast"
+	"github.com/junkerderprovinz/yggdrasil-go/src/tun"
+	"github.com/junkerderprovinz/yggdrasil-go/src/version"
 )
 
 func main() {

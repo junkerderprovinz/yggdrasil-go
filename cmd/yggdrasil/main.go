@@ -21,15 +21,15 @@ import (
 	"github.com/hjson/hjson-go/v4"
 	"github.com/kardianos/minwinsvc"
 
-	"github.com/yggdrasil-network/yggdrasil-go/src/address"
-	"github.com/yggdrasil-network/yggdrasil-go/src/admin"
-	"github.com/yggdrasil-network/yggdrasil-go/src/config"
-	"github.com/yggdrasil-network/yggdrasil-go/src/ipv6rwc"
+	"github.com/junkerderprovinz/yggdrasil-go/src/address"
+	"github.com/junkerderprovinz/yggdrasil-go/src/admin"
+	"github.com/junkerderprovinz/yggdrasil-go/src/config"
+	"github.com/junkerderprovinz/yggdrasil-go/src/ipv6rwc"
 
-	"github.com/yggdrasil-network/yggdrasil-go/src/core"
-	"github.com/yggdrasil-network/yggdrasil-go/src/multicast"
-	"github.com/yggdrasil-network/yggdrasil-go/src/tun"
-	"github.com/yggdrasil-network/yggdrasil-go/src/version"
+	"github.com/junkerderprovinz/yggdrasil-go/src/core"
+	"github.com/junkerderprovinz/yggdrasil-go/src/multicast"
+	"github.com/junkerderprovinz/yggdrasil-go/src/tun"
+	"github.com/junkerderprovinz/yggdrasil-go/src/version"
 )
 
 type node struct {

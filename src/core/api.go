@@ -10,8 +10,8 @@ import (
 
 	"github.com/Arceliar/phony"
 
-	"github.com/Arceliar/ironwood/network"
-	"github.com/yggdrasil-network/yggdrasil-go/src/address"
+	"github.com/junkerderprovinz/ironwood/network"
+	"github.com/junkerderprovinz/yggdrasil-go/src/address"
 )
 
 type SelfInfo struct {

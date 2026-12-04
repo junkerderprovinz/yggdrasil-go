@@ -9,14 +9,14 @@ import (
 	"net"
 	"net/url"
 
-	iwe "github.com/Arceliar/ironwood/encrypted"
-	iwn "github.com/Arceliar/ironwood/network"
-	iwt "github.com/Arceliar/ironwood/types"
+	iwe "github.com/junkerderprovinz/ironwood/encrypted"
+	iwn "github.com/junkerderprovinz/ironwood/network"
+	iwt "github.com/junkerderprovinz/ironwood/types"
 	"github.com/Arceliar/phony"
 	"github.com/gologme/log"
 
-	"github.com/yggdrasil-network/yggdrasil-go/src/address"
-	"github.com/yggdrasil-network/yggdrasil-go/src/version"
+	"github.com/junkerderprovinz/yggdrasil-go/src/address"
+	"github.com/junkerderprovinz/yggdrasil-go/src/version"
 )
 
 // The Core object represents the Yggdrasil node. You should create a Core

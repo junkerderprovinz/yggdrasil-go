@@ -11,10 +11,10 @@ import (
 	"golang.org/x/net/icmp"
 	"golang.org/x/net/ipv6"
 
-	iwt "github.com/Arceliar/ironwood/types"
+	iwt "github.com/junkerderprovinz/ironwood/types"
 
-	"github.com/yggdrasil-network/yggdrasil-go/src/address"
-	"github.com/yggdrasil-network/yggdrasil-go/src/core"
+	"github.com/junkerderprovinz/yggdrasil-go/src/address"
+	"github.com/junkerderprovinz/yggdrasil-go/src/core"
 )
 
 const keyStoreTimeout = 2 * time.Minute

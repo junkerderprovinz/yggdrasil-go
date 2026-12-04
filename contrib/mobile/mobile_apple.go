@@ -15,7 +15,7 @@ import "C"
 import (
 	"unsafe"
 
-	"github.com/yggdrasil-network/yggdrasil-go/src/tun"
+	"github.com/junkerderprovinz/yggdrasil-go/src/tun"
 )
 
 type MobileLogger struct {
