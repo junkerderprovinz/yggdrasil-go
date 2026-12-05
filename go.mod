@@ -9,7 +9,7 @@ require (
 	github.com/gologme/log v1.3.0
 	github.com/hashicorp/go-syslog v1.0.1
 	github.com/hjson/hjson-go/v4 v4.7.1
-	github.com/junkerderprovinz/ironwood v0.0.0-20261204000050-1ccf75e01285
+	github.com/junkerderprovinz/ironwood v0.0.0-20261205173028-d719156ed138
 	github.com/kardianos/minwinsvc v1.0.2
 	github.com/quic-go/quic-go v0.66.0
 	github.com/vishvananda/netlink v1.3.1
